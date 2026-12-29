@@ -66,9 +66,14 @@ Develop a reusable PowerShell reporting solution that connects to Microsoft Grap
 
 **Objective:** Demonstrate safe pilot endpoint enrolment, Windows policy management, Win32 application deployment, versioned supersedence, detection-rule troubleshooting, managed uninstall and structured test evidence in a controlled non-production tenant.
 
-**Demonstrated capabilities:**
-- Capability 1
-- Capability 2
+**Planned capabilities:**
+
+- Windows 11 device enrolment and management through Microsoft Intune.
+- Endpoint configuration and compliance policy deployment.
+- Win32 application packaging and deployment.
+- Application detection rules and installation troubleshooting.
+- Application supersedence and managed uninstallation.
+- Deployment validation and evidence-based technical documentation.
 
 **Project location:** [Lab 02 — Intune Endpoint Engineering and Application Lifecycle](labs/02-intune-endpoint-engineering/)
 
